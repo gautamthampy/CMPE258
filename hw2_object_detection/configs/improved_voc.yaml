@@ -1,0 +1,31 @@
+experiment_name: improved_yolov8s_voc
+data: VOC.yaml
+model: yolov8s.pt
+seed: 42
+device: auto
+epochs: 100
+imgsz: 768
+batch: 16
+optimizer: AdamW
+lr0: 0.001
+lrf: 0.01
+weight_decay: 0.0005
+patience: 25
+workers: 2
+pretrained: true
+cache: ram
+amp: true
+cos_lr: true
+close_mosaic: 10
+freeze: 0
+notes: Improved run with a stronger detector, larger image size, AdamW, and cosine learning rate scheduling.
+augmentation:
+  mosaic: 1.0
+  mixup: 0.1
+  degrees: 5.0
+  translate: 0.1
+  scale: 0.5
+  fliplr: 0.5
+  hsv_h: 0.02
+  hsv_s: 0.8
+  hsv_v: 0.5

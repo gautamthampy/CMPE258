@@ -1,0 +1,6 @@
+artifacts/
+datasets/
+*.pt
+*.cache
+artifacts.zip
+datasets.zip

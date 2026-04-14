@@ -1,0 +1,31 @@
+experiment_name: baseline_yolov8n_voc
+data: VOC.yaml
+model: yolov8n.pt
+seed: 42
+device: auto
+epochs: 50
+imgsz: 640
+batch: 16
+optimizer: SGD
+lr0: 0.01
+lrf: 0.01
+weight_decay: 0.0005
+patience: 15
+workers: 2
+pretrained: true
+cache: false
+amp: true
+cos_lr: false
+close_mosaic: 10
+freeze:
+notes: Baseline fine-tuning run with a small pretrained detector and near-default optimization.
+augmentation:
+  mosaic: 1.0
+  mixup: 0.0
+  degrees: 0.0
+  translate: 0.1
+  scale: 0.5
+  fliplr: 0.5
+  hsv_h: 0.015
+  hsv_s: 0.7
+  hsv_v: 0.4
