@@ -1,0 +1,30 @@
+{
+  "train_answer_type_counts": {
+    "binary": 1438,
+    "float": 2774,
+    "integer": 611,
+    "roman": 1387,
+    "text": 2150
+  },
+  "train_reasoning_family_counts": {
+    "bit_reasoning": 1753,
+    "equation": 1368,
+    "general": 3852,
+    "symbolic_text": 1387
+  },
+  "train_rows": 8360,
+  "validation_answer_type_counts": {
+    "binary": 196,
+    "float": 378,
+    "integer": 84,
+    "roman": 189,
+    "text": 293
+  },
+  "validation_reasoning_family_counts": {
+    "bit_reasoning": 239,
+    "equation": 187,
+    "general": 525,
+    "symbolic_text": 189
+  },
+  "validation_rows": 1140
+}

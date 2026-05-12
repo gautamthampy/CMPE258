@@ -1,0 +1,20 @@
+{
+  "seed": 42,
+  "train_answer_types": {
+    "binary": 1438,
+    "float": 2774,
+    "integer": 611,
+    "roman": 1387,
+    "text": 2150
+  },
+  "train_rows": 8360,
+  "validation_answer_types": {
+    "binary": 196,
+    "float": 378,
+    "integer": 84,
+    "roman": 189,
+    "text": 293
+  },
+  "validation_rows": 1140,
+  "validation_size": 0.12
+}
